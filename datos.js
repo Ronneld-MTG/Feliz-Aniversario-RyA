@@ -10,12 +10,12 @@ window.PAREJA = {
   frase: "Cada dia contigo es mi lugar favorito.",
 
   cancion: {
-    titulo: "Nuestra cancion",
-    artista: "Ana & Juan",
+    titulo: "Hasta Ese Dia",
+    artista: "Lasso",
     portada: "fotos/portada.svg",
     // Pon aqui un mp3 propio, p. ej. "musica/cancion.mp3".
     // Si queda vacio, suena una melodia de demostracion.
-    audio: ""
+    audio: "musica/cancion.mp3"
   },
 
   historia: [
