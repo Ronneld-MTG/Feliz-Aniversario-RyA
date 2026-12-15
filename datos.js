@@ -13,7 +13,7 @@ window.PAREJA = {
   cancion: {
     titulo: "Hasta Ese Día",
     artista: "Lasso",
-    portada: "fotos/f02.jpg",
+    portada: "fotos/f16.jpg",
     // Pon aqui un mp3 propio, p. ej. "musica/cancion.mp3".
     // Si queda vacio, suena una melodia de demostracion.
     audio: "musica/cancion.mp3"
@@ -21,21 +21,25 @@ window.PAREJA = {
 
   // fecha: "AAAA", "AAAA-MM" o "AAAA-MM-DD"
   historia: [
-    { fecha: "2021-12-16", titulo: "Venezuela: nos casamos", texto: "Dijimos que sí, y con esa promesa empezó el viaje más importante de nuestras vidas.", foto: "fotos/f07.jpg" },
+    { fecha: "2021-12-16", titulo: "Venezuela: nos casamos", texto: "Dijimos que sí, y con esa promesa empezó el viaje más importante de nuestras vidas.", foto: "fotos/f16.jpg" },
     { fecha: "2022", titulo: "Salimos juntos", texto: "Recién casados, con una maleta llena de sueños y sin saber a dónde nos llevaría el camino.", foto: "fotos/f01.jpg" },
-    { fecha: "2022", titulo: "Perú · 8 meses", texto: "Buses, aviones, desiertos y ríos. Lo poco que teníamos alcanzaba, porque nos teníamos el uno al otro.", foto: "fotos/f06.jpg" },
-    { fecha: "2023", titulo: "Chile · casi 2 años", texto: "Empezar de nuevo, trabajar duro y aprender a sentirnos en casa lejos de casa.", foto: "fotos/f10.jpg" },
+    { fecha: "2022", titulo: "Perú · 8 meses", texto: "Buses, aviones y ríos. Lo poco que teníamos alcanzaba, porque nos teníamos el uno al otro.", foto: "fotos/f06.jpg" },
+    { fecha: "2023", titulo: "Chile · casi 2 años", texto: "Cruzamos el desierto para llegar. Empezar de nuevo, trabajar duro y aprender a sentirnos en casa lejos de casa.", foto: "fotos/f10.jpg" },
     { fecha: "", titulo: "Llegó Noah", texto: "La semilla de nuestro amor. Desde ese día todo tiene más sentido.", foto: "fotos/f08.jpg" },
     { fecha: "", titulo: "Curitiba, Brasil", texto: "Hoy nos va súper bien. Y lo mejor: seguimos juntos, los tres.", foto: "fotos/f13.jpg" }
   ],
 
   galeria: [
-    "fotos/f02.jpg", "fotos/f01.jpg", "fotos/f03.jpg", "fotos/f04.jpg", "fotos/f05.jpg",
-    "fotos/f06.jpg", "fotos/f07.jpg", "fotos/f08.jpg", "fotos/f09.jpg", "fotos/f10.jpg",
-    "fotos/f11.jpg", "fotos/f12.jpg", "fotos/f13.jpg", "fotos/f14.jpg"
+    "fotos/f16.jpg", "fotos/f15.jpg", "fotos/f07.jpg", "fotos/f02.jpg", "fotos/f01.jpg",
+    "fotos/f03.jpg", "fotos/f04.jpg", "fotos/f05.jpg", "fotos/f06.jpg", "fotos/f08.jpg",
+    "fotos/f09.jpg", "fotos/f10.jpg", "fotos/f11.jpg", "fotos/f12.jpg", "fotos/f13.jpg",
+    "fotos/f14.jpg", "fotos/f17.jpg", "fotos/f18.jpg", "fotos/f19.jpg", "fotos/f20.jpg",
+    "fotos/f21.jpg", "fotos/f22.jpg", "fotos/f23.jpg", "fotos/f24.jpg", "fotos/f25.jpg",
+    "fotos/f26.jpg", "fotos/f27.jpg", "fotos/f28.jpg", "fotos/f29.jpg", "fotos/f30.jpg",
+    "fotos/f31.jpg"
   ],
 
-  carta: "Mi amor, Alejandra:\n\nEl 16 de diciembre de 2021 nos casamos en Venezuela y, casi sin tiempo de acostumbrarnos a decirnos esposo y esposa, tomamos las maletas y salimos juntos. No sabíamos a dónde nos iba a llevar el camino, pero sí sabíamos con quién lo íbamos a recorrer.\n\nVinieron los buses, los aviones, los desiertos y los ríos de Perú. Después Chile: casi dos años de empezar otra vez, de trabajar duro y de aprender a sentirnos en casa lejos de casa. Y allí llegó Noah, la semilla de nuestro amor, a recordarnos por qué hacemos todo esto.\n\nHoy cumplimos cinco años. Desde Curitiba miro hacia atrás y veo que en cada parada hubo algo que nunca cambió: tú. Cuando estuve cansado, me sostuviste. Cuando dudé, creíste por los dos. Eres el pilar que me ha mantenido de pie todos estos años.\n\nEres hermosa, eres muy especial para mí y eres la mejor compañera de viaje que la vida me pudo dar. Gracias por elegirme, por tu paciencia, por tu risa y por cada día que construimos juntos.\n\nFeliz aniversario. Lo que venga, lo vivimos juntos.\n\nTe amo,\nRonneld",
+  carta: "Mi amor, Alejandra:\n\nEl 16 de diciembre de 2021 nos casamos en Venezuela y, casi sin tiempo de acostumbrarnos a decirnos esposo y esposa, tomamos las maletas y salimos juntos. No sabíamos a dónde nos iba a llevar el camino, pero sí sabíamos con quién lo íbamos a recorrer.\n\nVinieron los buses, los aviones y los ríos de Perú. Después cruzamos el desierto hasta Chile: casi dos años de empezar otra vez, de trabajar duro y de aprender a sentirnos en casa lejos de casa. Y allí llegó Noah, la semilla de nuestro amor, a recordarnos por qué hacemos todo esto.\n\nHoy cumplimos cinco años. Desde Curitiba miro hacia atrás y veo que en cada parada hubo algo que nunca cambió: tú. Cuando estuve cansado, me sostuviste. Cuando dudé, creíste por los dos. Eres el pilar que me ha mantenido de pie todos estos años.\n\nEres hermosa, eres muy especial para mí y eres la mejor compañera de viaje que la vida me pudo dar. Gracias por elegirme, por tu paciencia, por tu risa y por cada día que construimos juntos.\n\nFeliz aniversario. Lo que venga, lo vivimos juntos.\n\nTe amo,\nTu negrito bello",
 
   // Mensaje con candado: null = sin sorpresa. Ej.: { fecha: "2027-01-01T00:00", texto: "..." }
   sorpresa: null
