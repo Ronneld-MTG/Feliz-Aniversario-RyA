@@ -8,6 +8,6 @@ if "%MSG%"=="" set "MSG=Actualizacion %date% %time:~0,5%"
 git add -A
 git diff --cached --quiet && (echo No hay cambios.) || git commit -m "%MSG%"
 git push -u origin main
-if errorlevel 1 (echo. & echo ERROR al subir: revisa la conexion o el login de GitHub.) else (echo. & echo Listo. En 1 minuto: https://ronneld-mtg.github.io/appron/)
+if errorlevel 1 (echo. & echo ERROR al subir: revisa la conexion o el login de GitHub.) else (echo. & echo Listo. En 1 minuto: https://ronneld-mtg.github.io/Feliz-Aniversario-RyA/)
 pause
 endlocal
