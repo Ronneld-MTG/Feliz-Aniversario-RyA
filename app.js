@@ -12,7 +12,11 @@
   var MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
   function fechaLarga(s) {
     // "AAAA-MM-DD" se interpreta como UTC y en America cae el dia anterior: forzar hora local
-    if (/^\d{4}-\d{2}-\d{2}$/.test(s || "")) s += "T00:00";
+    s = s || "";
+    if (/^\d{4}$/.test(s)) return s;                                  // solo el año
+    var ym = s.match(/^(\d{4})-(\d{2})$/);                            // año y mes
+    if (ym) return MESES[+ym[2] - 1] + " " + ym[1];
+    if (/^\d{4}-\d{2}-\d{2}$/.test(s)) s += "T00:00";
     var d = new Date(s); if (isNaN(d)) return s || "";
     return d.getDate() + " " + MESES[d.getMonth()] + " " + d.getFullYear();
   }
@@ -20,6 +24,7 @@
 
   // ---------- Contenido ----------
   document.title = (P.nombre1 || "") + " & " + (P.nombre2 || "");
+  if (P.titulo) $("eyebrow").textContent = P.titulo;
   $("n1").textContent = P.nombre1 || "";
   $("n2").textContent = P.nombre2 || "";
   $("frase").textContent = P.frase || "";

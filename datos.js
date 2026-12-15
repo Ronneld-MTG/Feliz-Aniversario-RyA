@@ -3,39 +3,40 @@
 //  generarlo) y abre index.html. Todo el contenido sale de aqui.
 // =====================================================================
 window.PAREJA = {
-  nombre1: "Ana",
-  nombre2: "Juan",
-  // Fecha en que empezo la historia (AAAA-MM-DDTHH:MM)
-  desde: "2021-02-14T20:30",
-  frase: "Cada dia contigo es mi lugar favorito.",
+  titulo: "Feliz aniversario",
+  nombre1: "Ronneld",
+  nombre2: "Alejandra",
+  // Fecha de la boda (AAAA-MM-DDTHH:MM). PENDIENTE: confirmar el dia exacto.
+  desde: "2022-01-01T00:00",
+  frase: "Eres el pilar que me ha mantenido de pie todos estos años.",
 
   cancion: {
-    titulo: "Hasta Ese Dia",
+    titulo: "Hasta Ese Día",
     artista: "Lasso",
-    portada: "fotos/portada.svg",
+    portada: "fotos/f02.jpg",
     // Pon aqui un mp3 propio, p. ej. "musica/cancion.mp3".
     // Si queda vacio, suena una melodia de demostracion.
     audio: "musica/cancion.mp3"
   },
 
+  // fecha: "AAAA", "AAAA-MM" o "AAAA-MM-DD"
   historia: [
-    { fecha: "2021-02-14", titulo: "El primer cafe", texto: "Un cafe que iba a durar 20 minutos y duro 4 horas.", foto: "fotos/foto1.svg" },
-    { fecha: "2021-08-07", titulo: "Atardecer en la playa", texto: "Donde nos dijimos te quiero por primera vez.", foto: "fotos/foto2.svg" },
-    { fecha: "2022-05-20", titulo: "Nuestro primer viaje", texto: "Perdimos el tren y fue el mejor dia del viaje.", foto: "fotos/foto3.svg" },
-    { fecha: "2023-11-01", titulo: "Nuestra casa", texto: "Cajas por todos lados y una pizza en el piso.", foto: "fotos/foto4.svg" },
-    { fecha: "2025-02-14", titulo: "El si", texto: "La pregunta mas facil de responder.", foto: "fotos/foto5.svg" }
+    { fecha: "2022", titulo: "Venezuela: nos casamos", texto: "Dijimos que sí, y con esa promesa empezó el viaje más importante de nuestras vidas.", foto: "fotos/f07.jpg" },
+    { fecha: "2022", titulo: "Salimos juntos", texto: "Recién casados, con una maleta llena de sueños y sin saber a dónde nos llevaría el camino.", foto: "fotos/f01.jpg" },
+    { fecha: "2022", titulo: "Perú · 8 meses", texto: "Buses, aviones, desiertos y ríos. Lo poco que teníamos alcanzaba, porque nos teníamos el uno al otro.", foto: "fotos/f06.jpg" },
+    { fecha: "2023", titulo: "Chile · casi 2 años", texto: "Empezar de nuevo, trabajar duro y aprender a sentirnos en casa lejos de casa.", foto: "fotos/f10.jpg" },
+    { fecha: "", titulo: "Llegó Noah", texto: "La semilla de nuestro amor. Desde ese día todo tiene más sentido.", foto: "fotos/f08.jpg" },
+    { fecha: "", titulo: "Curitiba, Brasil", texto: "Hoy nos va súper bien. Y lo mejor: seguimos juntos, los tres.", foto: "fotos/f13.jpg" }
   ],
 
   galeria: [
-    "fotos/foto1.svg", "fotos/foto2.svg", "fotos/foto3.svg",
-    "fotos/foto4.svg", "fotos/foto5.svg", "fotos/foto6.svg"
+    "fotos/f02.jpg", "fotos/f01.jpg", "fotos/f03.jpg", "fotos/f04.jpg", "fotos/f05.jpg",
+    "fotos/f06.jpg", "fotos/f07.jpg", "fotos/f08.jpg", "fotos/f09.jpg", "fotos/f10.jpg",
+    "fotos/f11.jpg", "fotos/f12.jpg", "fotos/f13.jpg", "fotos/f14.jpg"
   ],
 
-  carta: "Mi amor:\n\nSi pudiera volver a elegir, te elegiria otra vez, en cada version de mi vida. Gracias por los cafes, los viajes, las risas y hasta los trenes perdidos.\n\nEste QR es para que, cuando quieras, vuelvas a todo lo que hemos vivido.\n\nTe quiero.\nJuan",
+  carta: "Mi amor, Alejandra:\n\nEn 2022 nos casamos en Venezuela y, casi sin tiempo de acostumbrarnos a decirnos esposo y esposa, tomamos las maletas y salimos juntos. No sabíamos a dónde nos iba a llevar el camino, pero sí sabíamos con quién lo íbamos a recorrer.\n\nVinieron los buses, los aviones, los desiertos y los ríos de Perú. Después Chile: casi dos años de empezar otra vez, de trabajar duro y de aprender a sentirnos en casa lejos de casa. Y allí llegó Noah, la semilla de nuestro amor, a recordarnos por qué hacemos todo esto.\n\nHoy, en Curitiba, miro hacia atrás y veo que en cada parada hubo algo que nunca cambió: tú. Cuando estuve cansado, me sostuviste. Cuando dudé, creíste por los dos. Eres el pilar que me ha mantenido de pie todos estos años.\n\nEres hermosa, eres muy especial para mí y eres la mejor compañera de viaje que la vida me pudo dar. Gracias por elegirme, por tu paciencia, por tu risa y por cada día que construimos juntos.\n\nFeliz aniversario. Lo que venga, lo vivimos juntos.\n\nTe amo,\nRonneld",
 
-  sorpresa: {
-    // Se desbloquea en esta fecha; antes muestra una cuenta regresiva.
-    fecha: "2027-02-14T00:00",
-    texto: "Reserva el fin de semana: nos vamos a donde empezo todo. ✈️"
-  }
+  // Mensaje con candado: null = sin sorpresa. Ej.: { fecha: "2027-01-01T00:00", texto: "..." }
+  sorpresa: null
 };
