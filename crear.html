@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crear regalo QR</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#140910;--card:#21111b;--borde:#3a2030;--txt:#fbeff3;--suave:#c9a9b6;--rosa:#ff4d6d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--txt);padding:24px 16px 60px}
+.wrap{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+h1{font-family:"Playfair Display",serif;font-size:32px;margin-bottom:4px}
+.sub{color:var(--suave);margin-bottom:22px}
+fieldset{border:1px solid var(--borde);background:var(--card);border-radius:18px;padding:18px;margin-bottom:16px}
+legend{padding:0 8px;font-weight:600;color:var(--rosa)}
+label{display:block;font-size:13px;color:var(--suave);margin:10px 0 4px}
+input,textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--borde);background:#170b12;color:var(--txt);font:inherit}
+textarea{min-height:110px;resize:vertical}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mom{border:1px dashed var(--borde);border-radius:12px;padding:10px;margin-top:10px;position:relative}
+.quitar{position:absolute;top:6px;right:8px;color:var(--suave)}
+button{font:inherit;cursor:pointer;border:0;border-radius:999px;padding:11px 18px;font-weight:600}
+.pri{background:linear-gradient(135deg,var(--rosa),#c9184a);color:#fff}
+.sec{background:#2d1724;color:var(--txt);border:1px solid var(--borde)}
+.chico{padding:7px 12px;font-size:13px;margin-top:10px}
+.lado{position:sticky;top:16px}
+.tarjeta{background:#fff8f1;color:#4a2a22;border-radius:18px;padding:26px 20px;text-align:center}
+.tarjeta h2{font-family:"Playfair Display",serif;font-size:26px}
+.tarjeta p{font-style:italic;font-family:"Playfair Display",serif;margin:4px 0 16px}
+#qr{display:inline-block;padding:10px;background:#fff;border-radius:12px}
+#qr img,#qr canvas{display:block;width:220px!important;height:220px!important}
+.tarjeta small{display:block;margin-top:12px;font-size:12px;color:#8a6a5e}
+.acciones{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.aviso{font-size:12px;color:var(--suave);margin-top:10px;line-height:1.5}
+.aviso.mal{color:#ffb4a2}
+#link{font-size:12px;word-break:break-all;color:var(--suave);margin-top:10px;max-height:70px;overflow:auto}
+@media print{body{background:#fff;padding:0}form,.acciones,.aviso,#link,h1,.sub{display:none!important}.wrap{display:block}.tarjeta{width:9cm;margin:2cm auto;border:1px solid #ddd}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<form id="f" onsubmit="return false">
+  <h1>Crear regalo QR</h1>
+  <p class="sub">Completa los datos, genera el QR y pruébalo con el celular.</p>
+
+  <fieldset><legend>La pareja</legend>
+    <div class="fila">
+      <div><label>Nombre 1</label><input name="nombre1"></div>
+      <div><label>Nombre 2</label><input name="nombre2"></div>
+    </div>
+    <label>Juntos desde</label><input type="datetime-local" name="desde">
+    <label>Frase</label><input name="frase">
+  </fieldset>
+
+  <fieldset><legend>Nuestra canción</legend>
+    <div class="fila">
+      <div><label>Título</label><input name="titulo"></div>
+      <div><label>Artista</label><input name="artista"></div>
+    </div>
+    <label>Archivo de audio (ruta o URL del mp3; vacío = melodía demo)</label><input name="audio" placeholder="musica/cancion.mp3">
+  </fieldset>
+
+  <fieldset><legend>Momentos</legend>
+    <div id="momentos"></div>
+    <button type="button" class="sec chico" id="addMom">+ Agregar momento</button>
+  </fieldset>
+
+  <fieldset><legend>Galería</legend>
+    <label>Fotos (se reducen a 800 px; sólo van en el datos.js descargado)</label>
+    <input type="file" id="fotos" accept="image/*" multiple>
+    <p class="aviso" id="fotosInfo">Sin fotos nuevas: se usan las de ejemplo.</p>
+  </fieldset>
+
+  <fieldset><legend>Carta y sorpresa</legend>
+    <label>Carta</label><textarea name="carta"></textarea>
+    <label>La sorpresa se abre el</label><input type="datetime-local" name="sfecha">
+    <label>Texto de la sorpresa</label><input name="stexto">
+  </fieldset>
+</form>
+
+<aside class="lado">
+  <div class="tarjeta">
+    <h2 id="tNom">Ana &amp; Juan</h2>
+    <p>Escanéame ❤</p>
+    <div id="qr"></div>
+    <small id="tFecha"></small>
+  </div>
+  <label>Dirección donde estará publicada la página</label>
+  <input id="base" placeholder="https://tusitio.com/ana-y-juan/">
+  <div class="acciones">
+    <button class="pri" id="gen">Generar QR</button>
+    <button class="sec" id="abrir">Ver página</button>
+    <button class="sec" id="bajar">Descargar datos.js</button>
+    <button class="sec" onclick="print()">Imprimir tarjeta</button>
+  </div>
+  <p class="aviso" id="aviso"></p>
+  <div id="link"></div>
+</aside>
+</div>
+
+<script src="lib/qrcode.min.js"></script>
+<script src="datos.js"></script>
+<script src="crear.js"></script>
+</body>
+</html>

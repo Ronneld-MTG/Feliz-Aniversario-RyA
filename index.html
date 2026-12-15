@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#140910">
+<title>Nuestra historia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<canvas id="corazones" aria-hidden="true"></canvas>
+
+<!-- Pantalla de bienvenida: el toque inicial permite que suene la musica -->
+<div id="intro" class="intro">
+  <div class="intro-corazon">❤</div>
+  <p class="intro-txt">Alguien guardo algo especial para ti</p>
+  <button id="btnAbrir" class="btn">Toca para abrir</button>
+</div>
+
+<main id="app" class="app" hidden>
+  <header class="portada seccion">
+    <p class="eyebrow">Nuestra historia</p>
+    <h1><span id="n1"></span> <em>&amp;</em> <span id="n2"></span></h1>
+    <p id="frase" class="frase"></p>
+    <p id="desde" class="desde"></p>
+  </header>
+
+  <!-- Reproductor -->
+  <section class="seccion player" aria-label="Nuestra cancion">
+    <div class="disco-wrap">
+      <img id="cover" class="cover" alt="Portada de la cancion">
+    </div>
+    <div class="meta">
+      <div>
+        <h2 id="tit" class="tit"></h2>
+        <p id="art" class="art"></p>
+      </div>
+      <button id="like" class="like" aria-label="Me gusta">♥</button>
+    </div>
+    <div class="barra" id="barra"><div id="prog" class="prog"></div></div>
+    <div class="tiempos"><span id="tAct">0:00</span><span id="tTot">0:00</span></div>
+    <div class="controles">
+      <button class="ctl" id="atras" aria-label="Atras">⏮</button>
+      <button class="ctl play" id="play" aria-label="Reproducir">▶</button>
+      <button class="ctl" id="adelante" aria-label="Adelante">⏭</button>
+    </div>
+    <audio id="audio" preload="metadata"></audio>
+  </section>
+
+  <!-- Contador -->
+  <section class="seccion">
+    <h2 class="titulo">Juntos hace</h2>
+    <div class="contador" id="contador"></div>
+  </section>
+
+  <!-- Linea de tiempo -->
+  <section class="seccion">
+    <h2 class="titulo">Nuestros momentos</h2>
+    <ol class="timeline" id="timeline"></ol>
+  </section>
+
+  <!-- Galeria -->
+  <section class="seccion">
+    <h2 class="titulo">Galeria</h2>
+    <div class="galeria" id="galeria"></div>
+  </section>
+
+  <!-- Carta -->
+  <section class="seccion">
+    <h2 class="titulo">Una carta para ti</h2>
+    <button class="sobre" id="sobre" aria-label="Abrir carta">
+      <span class="sobre-solapa"></span>
+      <span class="sobre-sello">❤</span>
+      <span class="sobre-txt">Toca para abrir</span>
+    </button>
+    <div class="carta" id="carta" hidden><p id="cartaTxt"></p></div>
+  </section>
+
+  <!-- Sorpresa con fecha -->
+  <section class="seccion">
+    <h2 class="titulo">Sorpresa</h2>
+    <div class="sorpresa" id="sorpresa"></div>
+  </section>
+
+  <footer class="pie">Hecho con ❤ · escanea, recuerda, vuelve</footer>
+</main>
+
+<div class="lightbox" id="lightbox" hidden><img id="lbImg" alt=""></div>
+
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
