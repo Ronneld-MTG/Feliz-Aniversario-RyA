@@ -47,15 +47,19 @@
   var qr = null;
   function generar() {
     var d = leer(), base = $("base").value.trim() || "index.html";
-    var url = base.split("#")[0] + "#d=" + b64(paraLink(d));
+    // Por defecto, el link corto: siempre abre lo ultimo publicado (datos.js).
+    // Con la casilla marcada, los textos del formulario viajan dentro del link (#d=...) y quedan fijos en ese QR.
+    var conDatos = $("conDatos") && $("conDatos").checked;
+    var url = base.split("#")[0] + (conDatos ? "#d=" + b64(paraLink(d)) : "");
     $("tNom").textContent = (d.nombre1 || "") + " & " + (d.nombre2 || "");
     $("tFecha").textContent = d.desde ? "Desde " + d.desde.slice(0, 10).split("-").reverse().join("/") : "";
     $("link").textContent = url;
     var aviso = $("aviso"); aviso.className = "aviso";
     $("qr").innerHTML = "";
     try {
-      qr = new QRCode($("qr"), { text: url, width: 440, height: 440, colorDark: "#4a2a22", colorLight: "#ffffff", correctLevel: QRCode.CorrectLevel.L });
-      aviso.textContent = "Link de " + url.length + " caracteres. " +
+      qr = new QRCode($("qr"), { text: url, width: 440, height: 440, colorDark: "#4a2a22", colorLight: "#ffffff", correctLevel: conDatos ? QRCode.CorrectLevel.L : QRCode.CorrectLevel.H });
+      if (!conDatos) { aviso.textContent = "QR del link corto: siempre muestra lo ultimo publicado. No hace falta reimprimirlo al cambiar textos o fotos."; return url; }
+      aviso.textContent = "Link de " + url.length + " caracteres. Este QR muestra SIEMPRE los textos de ahora, aunque despues publiques cambios. " +
         (url.length > 900 ? "Es largo: el QR queda denso. En la version real el QR lleva solo un link corto (tusitio.com/ana-y-juan) y los datos viven en el servidor." : "Escanealo con el celular para probar.");
       if (url.length > 900) aviso.className = "aviso mal";
     } catch (e) {
