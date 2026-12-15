@@ -27,7 +27,7 @@ window.PAREJA = {
     { fecha: "2023", titulo: "Chile · casi 2 años", texto: "Cruzamos el desierto para llegar. Empezar de nuevo, trabajar duro y aprender a sentirnos en casa lejos de casa.", foto: "fotos/f10.jpg" },
     { fecha: "", titulo: "Llegó Noah", texto: "La semilla de nuestro amor. Desde ese día todo tiene más sentido.", foto: "fotos/f08.jpg" },
     { fecha: "", titulo: "De vuelta en Venezuela · 2 o 3 meses", texto: "Tomamos un avión desde Chile y volvimos a casa unos meses, ahora con Noah en brazos.", foto: "" },
-    { fecha: "", titulo: "Curitiba, Brasil", texto: "Más aviones, y llegamos hasta aquí. Hoy nos va súper bien. Y lo mejor: seguimos juntos, los tres.", foto: "fotos/f13.jpg" }
+    { fecha: "", titulo: "Curitiba, Brasil", texto: "Más aviones, y llegamos hasta aquí. Hoy nos va súper bien. Y lo mejor: seguimos juntos, los tres.", foto: "fotos/f31.jpg" }
   ],
 
   galeria: [
