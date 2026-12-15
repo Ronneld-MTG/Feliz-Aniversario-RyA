@@ -7,7 +7,9 @@
 <title>Nuestra historia</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilos.css">
+<meta http-equiv="Cache-Control" content="no-cache">
+<script>document.write('<link rel="stylesheet" href="estilos.css?v=' + Date.now() + '">');</script>
+<noscript><link rel="stylesheet" href="estilos.css"></noscript>
 </head>
 <body>
 <canvas id="corazones" aria-hidden="true"></canvas>
@@ -89,7 +91,10 @@
 
 <div class="lightbox" id="lightbox" hidden><img id="lbImg" alt=""></div>
 
-<script src="datos.js"></script>
-<script src="app.js"></script>
+<!-- Siempre la ultima version de los datos (evita la cache de GitHub y del celular) -->
+<script>
+  var v = Date.now();
+  document.write('<script src="datos.js?v=' + v + '"><\/script><script src="app.js?v=' + v + '"><\/script>');
+</script>
 </body>
 </html>

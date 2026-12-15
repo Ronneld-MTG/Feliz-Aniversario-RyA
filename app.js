@@ -5,7 +5,9 @@
   var P = window.PAREJA || {};
   try {
     var m = location.hash.match(/[#&]d=([^&]+)/);
-    if (m) P = Object.assign({}, P, JSON.parse(decodeURIComponent(escape(atob(m[1].replace(/-/g, "+").replace(/_/g, "/"))))));
+    // Los datos del link (#d=) solo se usan si datos.js lo permite: asi un QR viejo
+    // hecho con crear.html no tapa lo publicado (fotos, carta) con textos antiguos.
+    if (m && P.usarDatosDelLink) P = Object.assign({}, P, JSON.parse(decodeURIComponent(escape(atob(m[1].replace(/-/g, "+").replace(/_/g, "/"))))));
   } catch (e) { console.warn("Link invalido, uso datos.js", e); }
 
   var $ = function (id) { return document.getElementById(id); };
