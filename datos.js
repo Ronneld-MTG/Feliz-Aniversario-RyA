@@ -6,8 +6,8 @@ window.PAREJA = {
   titulo: "Feliz aniversario",
   nombre1: "Ronneld",
   nombre2: "Alejandra",
-  // Fecha de la boda (AAAA-MM-DDTHH:MM). PENDIENTE: confirmar el dia exacto.
-  desde: "2022-01-01T00:00",
+  // Fecha de la boda (AAAA-MM-DDTHH:MM)
+  desde: "2021-12-16T00:00",
   frase: "Eres el pilar que me ha mantenido de pie todos estos años.",
 
   cancion: {
@@ -21,7 +21,7 @@ window.PAREJA = {
 
   // fecha: "AAAA", "AAAA-MM" o "AAAA-MM-DD"
   historia: [
-    { fecha: "2022", titulo: "Venezuela: nos casamos", texto: "Dijimos que sí, y con esa promesa empezó el viaje más importante de nuestras vidas.", foto: "fotos/f07.jpg" },
+    { fecha: "2021-12-16", titulo: "Venezuela: nos casamos", texto: "Dijimos que sí, y con esa promesa empezó el viaje más importante de nuestras vidas.", foto: "fotos/f07.jpg" },
     { fecha: "2022", titulo: "Salimos juntos", texto: "Recién casados, con una maleta llena de sueños y sin saber a dónde nos llevaría el camino.", foto: "fotos/f01.jpg" },
     { fecha: "2022", titulo: "Perú · 8 meses", texto: "Buses, aviones, desiertos y ríos. Lo poco que teníamos alcanzaba, porque nos teníamos el uno al otro.", foto: "fotos/f06.jpg" },
     { fecha: "2023", titulo: "Chile · casi 2 años", texto: "Empezar de nuevo, trabajar duro y aprender a sentirnos en casa lejos de casa.", foto: "fotos/f10.jpg" },
@@ -35,7 +35,7 @@ window.PAREJA = {
     "fotos/f11.jpg", "fotos/f12.jpg", "fotos/f13.jpg", "fotos/f14.jpg"
   ],
 
-  carta: "Mi amor, Alejandra:\n\nEn 2022 nos casamos en Venezuela y, casi sin tiempo de acostumbrarnos a decirnos esposo y esposa, tomamos las maletas y salimos juntos. No sabíamos a dónde nos iba a llevar el camino, pero sí sabíamos con quién lo íbamos a recorrer.\n\nVinieron los buses, los aviones, los desiertos y los ríos de Perú. Después Chile: casi dos años de empezar otra vez, de trabajar duro y de aprender a sentirnos en casa lejos de casa. Y allí llegó Noah, la semilla de nuestro amor, a recordarnos por qué hacemos todo esto.\n\nHoy, en Curitiba, miro hacia atrás y veo que en cada parada hubo algo que nunca cambió: tú. Cuando estuve cansado, me sostuviste. Cuando dudé, creíste por los dos. Eres el pilar que me ha mantenido de pie todos estos años.\n\nEres hermosa, eres muy especial para mí y eres la mejor compañera de viaje que la vida me pudo dar. Gracias por elegirme, por tu paciencia, por tu risa y por cada día que construimos juntos.\n\nFeliz aniversario. Lo que venga, lo vivimos juntos.\n\nTe amo,\nRonneld",
+  carta: "Mi amor, Alejandra:\n\nEl 16 de diciembre de 2021 nos casamos en Venezuela y, casi sin tiempo de acostumbrarnos a decirnos esposo y esposa, tomamos las maletas y salimos juntos. No sabíamos a dónde nos iba a llevar el camino, pero sí sabíamos con quién lo íbamos a recorrer.\n\nVinieron los buses, los aviones, los desiertos y los ríos de Perú. Después Chile: casi dos años de empezar otra vez, de trabajar duro y de aprender a sentirnos en casa lejos de casa. Y allí llegó Noah, la semilla de nuestro amor, a recordarnos por qué hacemos todo esto.\n\nHoy cumplimos cinco años. Desde Curitiba miro hacia atrás y veo que en cada parada hubo algo que nunca cambió: tú. Cuando estuve cansado, me sostuviste. Cuando dudé, creíste por los dos. Eres el pilar que me ha mantenido de pie todos estos años.\n\nEres hermosa, eres muy especial para mí y eres la mejor compañera de viaje que la vida me pudo dar. Gracias por elegirme, por tu paciencia, por tu risa y por cada día que construimos juntos.\n\nFeliz aniversario. Lo que venga, lo vivimos juntos.\n\nTe amo,\nRonneld",
 
   // Mensaje con candado: null = sin sorpresa. Ej.: { fecha: "2027-01-01T00:00", texto: "..." }
   sorpresa: null
